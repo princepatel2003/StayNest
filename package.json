@@ -4,7 +4,7 @@
   "description": "Property rental and listing platform built with Node.js, Express.js, MongoDB and EJS",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js"
   },
   "keywords": [
     "nodejs",
