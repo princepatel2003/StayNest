@@ -62,8 +62,8 @@ passport.deserializeUser(User.deserializeUser());
 
 
 
-app.get("/",(req,res)=>{
-    res.send("app is working");
+app.get("/", (req, res) => {
+  res.redirect("/listings");
 });
 
 //middleware for the flash
